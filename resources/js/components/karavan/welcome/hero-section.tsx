@@ -43,9 +43,10 @@ export default function HeroSection() {
                     </div>
                 </div>
                 <div className="flex justify-center lg:justify-start mt-8 gap-4 md:gap-8">
-                    <Link
-                        target="_blank"
+                    <a
                         href="https://www.roblox.com/games/106041739530903/Karaventure"
+                        target="_blank"
+                        rel="noopener noreferrer"
                         className="
                             group
                             flex items-center justify-center gap-2
@@ -60,7 +61,7 @@ export default function HeroSection() {
                     >
                         Mulai Eksplorasi
                         <ChevronRight className="pt-0.5 h-5 w-5 group-hover:translate-x-1 transition-all duration-200" />
-                    </Link>
+                    </a>
                     <Link
                         href={explore()}
                         data={{ trending: true }}
